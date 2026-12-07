@@ -54,7 +54,7 @@ For categories to be properly working, the site needs category directories havin
 
 ```yaml
 ---
-description: "A description for the head's meta description tag created by this theme"
+description: "A description for the head's meta description tag created by this theme."
 category: manuals
 layout: category
 permalink: /:path/

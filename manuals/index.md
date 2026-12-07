@@ -1,5 +1,5 @@
 ---
-description: "Manuals to some features"
+description: "Manuals to some features."
 icon: 📚
 theme_color: hotpink
 category: manuals

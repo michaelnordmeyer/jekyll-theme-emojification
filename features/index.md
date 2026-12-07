@@ -1,5 +1,5 @@
 ---
-description: "A demo of the features"
+description: "A demo of the features."
 icon: 💐
 theme_color: gold
 category: features
